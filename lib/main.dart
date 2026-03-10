@@ -8,7 +8,7 @@ void main() {
         appBar: AppBar(
           backgroundColor: Colors.black,
           title: const Text(
-            "Login Screen",
+            "sign up Screen",
             style: TextStyle(
               color: Colors.white,
               fontSize: 20,
@@ -24,7 +24,7 @@ void main() {
               children: [
                 Image.asset('assets/download.jpeg'),
                 const Text(
-                  "login screen",
+                  "sign up screen",
                   style: TextStyle(
                     color: Colors.black,
                     fontSize: 25,
@@ -37,7 +37,7 @@ void main() {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: [
                       const Text(
-                        "Enter your username",
+                        "Enter your full name",
                         style: TextStyle(
                           fontWeight: FontWeight.w700,
                           fontSize: 16.0,
@@ -49,7 +49,7 @@ void main() {
                 TextField(
                   decoration: InputDecoration(
                     border: const OutlineInputBorder(),
-                    hintText: "Use Email or password",
+                    hintText: "enter your full name",
                     prefixIcon: const Icon(Icons.person),
                   ),
                 ),
@@ -59,7 +59,7 @@ void main() {
                     mainAxisAlignment: MainAxisAlignment.start,
                     children: [
                       const Text(
-                        "Enter your password",
+                        "Enter your mobile number",
                         style: TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.w700,
@@ -72,43 +72,32 @@ void main() {
                   obscureText: true,
                   decoration: InputDecoration(
                     border: const OutlineInputBorder(),
+                    hintText: "Enter your mobile number",
+                    prefixIcon: const Icon(Icons.person),
+                  ),
+                ),
+
+                const SizedBox(height: 20),
+                TextField(
+                  obscureText: true,
+                  decoration: InputDecoration(
+                    border: const OutlineInputBorder(),
                     hintText: "Enter your password",
                     prefixIcon: const Icon(Icons.password),
                     suffixIcon: const Icon(Icons.visibility_off),
                   ),
                 ),
-                const SizedBox(height: 20),
-                Container(
-                  height: 50.0,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: Colors.blueGrey,
-                    borderRadius: BorderRadius.circular(20),
-                  ),
-                  child: const Text(
-                    "login",
-                    style: TextStyle(fontSize: 16.0, color: Colors.white),
+                SizedBox(height: 20),
+                TextField(
+                  obscureText: true,
+                  decoration: InputDecoration(
+                    border: const OutlineInputBorder(),
+                    hintText: "Confirm your password",
+                    prefixIcon: const Icon(Icons.password),
+                    suffixIcon: const Icon(Icons.visibility_off),
                   ),
                 ),
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(10, 5, 10, 0),
-                  child: Row(
-                    children: [
-                      const Text("Dont have an account?"),
-                      const SizedBox(width: 5),
-                      const Text(
-                        "Signup",
-                        style: TextStyle(color: Colors.blueGrey),
-                      ),
-                      const Spacer(),
-                      const Text(
-                        "forgot password?",
-                        style: TextStyle(color: Colors.blueGrey),
-                      ),
-                      const Text("Reset"),
-                    ],
-                  ),
-                ),
+                SizedBox(height: 20),
               ],
             ),
           ),
